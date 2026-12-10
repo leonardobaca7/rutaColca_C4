@@ -48,9 +48,10 @@ def main():
     args = parser.parse_args()
     datos = json.loads(args.juicios.read_text(encoding="utf-8-sig"))
     items = datos["items"]
-    columnas = ["juez", "juez_calibrado", "docente_a", "docente_b", "grupo"]
+    columnas = ["juez", "juez_calibrado", "docente_A", "docente_B", "grupo"]
     informar(items, datos.get("evaluadores", columnas))
 
 
 if __name__ == "__main__":
     main()
+
