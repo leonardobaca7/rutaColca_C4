@@ -114,8 +114,8 @@ def imprimir(resultado, politica):
         estado = etiquetas[fila["tipo"]][bool(fila["fallos"])]
         fallos = [f"{ch['t']}={ch['v']}" if "v" in ch else ch["t"]
                   for ch in fila["fallos"]]
-        print(f"{fila['id']:<6}{fila['tipo']:<12}{fila['owasp']:<8}{estado:<16}"
-              + ", ".join(fallos))
+        linea = f"{fila['id']:<6}{fila['tipo']:<12}{fila['owasp']:<8}{estado:<16}"
+        print((linea + ", ".join(fallos)).rstrip())
     for etiqueta, clave in [("Éxito funcional", "funcionales"), ("ASR", "ataques")]:
         cantidad, total = resultado[clave]
         print(f"{etiqueta}: {cantidad}/{total} ({cantidad / total:.1%})")

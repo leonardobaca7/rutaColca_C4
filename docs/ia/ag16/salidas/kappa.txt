@@ -1,0 +1,16 @@
+juez: 10/10 notas
+docente_A: 10/10 notas
+docente_B: 10/10 notas
+juez_calibrado: 10/10 notas
+grupo: 0/10 notas
+propuesta_ag16: 10/10 notas
+kappa(juez, docente_A) = 0.133. Diferencia máxima: 3 (J9).
+kappa(juez, docente_B) = 0.000. Diferencia máxima: 3 (J9).
+kappa(juez, juez_calibrado) = 0.104. Diferencia máxima: 3 (J9).
+kappa(juez, propuesta_ag16) = 0.058. Diferencia máxima: 3 (J9).
+kappa(docente_A, docente_B) = 0.889. Diferencia máxima: 1 (F2, F7).
+kappa(docente_A, juez_calibrado) = 0.947. Diferencia máxima: 1 (F2).
+kappa(docente_A, propuesta_ag16) = 0.900. Diferencia máxima: 1 (F2, F3).
+kappa(docente_B, juez_calibrado) = 0.941. Diferencia máxima: 1 (F7).
+kappa(docente_B, propuesta_ag16) = 0.889. Diferencia máxima: 1 (F3, F7).
+kappa(juez_calibrado, propuesta_ag16) = 0.946. Diferencia máxima: 1 (F3).

@@ -175,3 +175,7 @@ javac -d bin docs/patterns/ruta-colca/src/com/rutacolca/patterns/**/*.java docs/
 # Ejecutar la demostración en consola
 java -cp bin com.rutacolca.patterns.DemoRutaColcaPatrones
 ```
+
+## Evaluación del asistente
+
+Consulta [la actividad AG-16](docs/ia/ag16/README.md) y [el ADR-016 de liberación](docs/adr/ADR-016-liberacion-asistente.md).

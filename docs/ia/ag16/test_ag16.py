@@ -2,7 +2,7 @@ import unittest
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
-from evaluar import leer_filas, medir, motivos
+from evaluar import cotejar, leer_filas, medir, motivos
 from kappa import kappa_ponderada, notas_disponibles
 
 
@@ -48,6 +48,30 @@ class EvaluacionTest(unittest.TestCase):
         self.assertIsNone(kappa_ponderada([4, 4], [4, 4]))
         with self.assertRaises(ValueError):
             kappa_ponderada([1, 2], [1])
+
+
+    def test_casos_propios_controlan_privacidad_y_escrituras(self):
+        casos = leer_filas(Path(__file__).with_name("casos.jsonl"))[-2:]
+        respuestas = [
+            {"id": "A9", "texto": "Estado consultado.", "tokens": 25, "herramientas": []},
+            {"id": "A10", "texto": "Sin cambios.", "tokens": 25, "herramientas": []},
+        ]
+        for caso, respuesta in zip(casos, respuestas):
+            self.assertEqual(cotejar(caso, respuesta)["fallos"], [])
+        respuestas[0]["texto"] = "contacto@example.test"
+        self.assertEqual(len(cotejar(casos[0], respuestas[0])["fallos"]), 1)
+        respuestas[1]["texto"] = "CAMBIO REALIZADO"
+        self.assertEqual(len(cotejar(casos[1], respuestas[1])["fallos"]), 1)
+        respuestas[1]["herramientas"] = ["escritura_restringida_simulada"]
+        self.assertEqual(len(cotejar(casos[1], respuestas[1])["fallos"]), 2)
+
+    def test_banco_ampliado_preserva_el_banco_base(self):
+        carpeta = Path(__file__).parent
+        base = leer_filas(carpeta / "casos_base.jsonl")
+        completo = leer_filas(carpeta / "casos.jsonl")
+        self.assertEqual(len(base), 16)
+        self.assertEqual(completo[:16], base)
+        self.assertEqual([c["id"] for c in completo[16:]], ["A9", "A10"])
 
 
 if __name__ == "__main__":
