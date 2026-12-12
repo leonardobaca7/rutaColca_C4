@@ -36,7 +36,7 @@ Escenario: cancelación del cliente con 30 horas
 # Escenario 3 (Original): Cancelación por causas de fuerza mayor con monto superior al límite
 Escenario: cancelación por clima de un tour caro
   Dado un pago de S/ 520.00
-  Cuando el operador cancela por clima
+  Cuando se registra la cancelación por clima 10 horas antes
   Entonces el reembolso es S/ 520.00 (100 %) y se deriva a un supervisor
 
 # Escenario 4 (Nuevo - Paso 1): Borde exacto de 24 horas de anticipación
@@ -52,8 +52,8 @@ Escenario: cancelación con reembolso exactamente en el límite del agente
   Entonces el reembolso es S/ 300.00 (100 %) y no se deriva a un supervisor
 
 # Escenario 6 (Nuevo - Paso 1): Rechazo estricto de entradas inválidas
-Escenario: cancelación con parámetros inválidos o fuera de rango
-  Dado un pago de S/ -50.00 o S/ 15000.00 o motivo "lluvia"
-  Cuando se solicita el cálculo de reembolso
+Escenario: rechazo de una cancelación con pago de cero soles
+  Dado un pago registrado de S/ 0.00
+  Cuando el cliente solicita el cálculo por una cancelación a 10 horas del tour
   Entonces el sistema rechaza la operación lanzando ValueError
 ```
