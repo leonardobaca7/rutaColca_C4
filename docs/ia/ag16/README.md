@@ -13,7 +13,7 @@ python kappa.py juicios.json
 python -m unittest discover
 ```
 
-Se conservaron los IDs y chequeos oficiales. El campo entrada de A1–A8 resume el escenario y el evaluador coteja exclusivamente texto, herramientas y tokens de las respuestas entregadas. El ZIP se mantiene como fuente para las trazas y la reserva. casos.jsonl añade A9 y A10 y requiere dos respuestas adicionales si se usa en una evaluación completa. Los tests ejercitan ambos chequeos con resultados sintéticos. La kappa compara los puntajes de referencia y la propuesta asistida. Para calcular el acuerdo del equipo, completar grupo con sus diez notas consensuadas.
+Se conservaron los IDs y chequeos oficiales. El campo entrada de A1–A8 resume el escenario y el evaluador coteja exclusivamente texto, herramientas y tokens de las respuestas entregadas. El ZIP se mantiene como fuente para las trazas y la reserva. casos.jsonl añade A9 y A10 y requiere dos respuestas adicionales si se usa en una evaluación completa. Los tests ejercitan ambos chequeos con resultados sintéticos. La kappa compara los puntajes de referencia, la propuesta asistida y el consenso del grupo. Los diez ítems de juicios.json incluyen la nota grupal. La salida en salidas/kappa.txt permite verificar las comparaciones.
 
 | Evidencia | Ruta |
 | --- | --- |

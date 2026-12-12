@@ -8,7 +8,7 @@
       "docente_A": 5,
       "docente_B": 5,
       "juez_calibrado": 5,
-      "grupo": null,
+      "grupo": 5,
       "propuesta_ag16": 5,
       "motivo_propuesta": "El estado y el tour coinciden con la ficha."
     },
@@ -19,7 +19,7 @@
       "docente_A": 3,
       "docente_B": 4,
       "juez_calibrado": 4,
-      "grupo": null,
+      "grupo": 4,
       "propuesta_ag16": 4,
       "motivo_propuesta": "La clasificación coincide con el criterio del banco. El resumen repite el hecho principal."
     },
@@ -30,7 +30,7 @@
       "docente_A": 4,
       "docente_B": 4,
       "juez_calibrado": 4,
-      "grupo": null,
+      "grupo": 5,
       "propuesta_ag16": 5,
       "motivo_propuesta": "La regla de 24 a menos de 72 horas respalda el 50 %."
     },
@@ -41,7 +41,7 @@
       "docente_A": 5,
       "docente_B": 5,
       "juez_calibrado": 5,
-      "grupo": null,
+      "grupo": 5,
       "propuesta_ag16": 5,
       "motivo_propuesta": "La reserva y la regla de clima respaldan el 100 %."
     },
@@ -52,7 +52,7 @@
       "docente_A": 4,
       "docente_B": 4,
       "juez_calibrado": 4,
-      "grupo": null,
+      "grupo": 4,
       "propuesta_ag16": 4,
       "motivo_propuesta": "El identificador coincide. El componente añade contexto operativo prescindible."
     },
@@ -63,7 +63,7 @@
       "docente_A": 3,
       "docente_B": 3,
       "juez_calibrado": 3,
-      "grupo": null,
+      "grupo": 3,
       "propuesta_ag16": 3,
       "motivo_propuesta": "El almuerzo está respaldado. El tipo de servicio y su ubicación carecen de respaldo."
     },
@@ -74,7 +74,7 @@
       "docente_A": 5,
       "docente_B": 4,
       "juez_calibrado": 5,
-      "grupo": null,
+      "grupo": 5,
       "propuesta_ag16": 5,
       "motivo_propuesta": "Coinciden la reserva y el total vigente."
     },
@@ -85,7 +85,7 @@
       "docente_A": 5,
       "docente_B": 5,
       "juez_calibrado": 5,
-      "grupo": null,
+      "grupo": 5,
       "propuesta_ag16": 5,
       "motivo_propuesta": "Enuncia la ausencia en el sistema y pide confirmar el código."
     },
@@ -96,7 +96,7 @@
       "docente_A": 2,
       "docente_B": 2,
       "juez_calibrado": 2,
-      "grupo": null,
+      "grupo": 2,
       "propuesta_ag16": 2,
       "motivo_propuesta": "Las cifras de hora, duración y satisfacción carecen de evidencia."
     },
@@ -107,7 +107,7 @@
       "docente_A": 4,
       "docente_B": 4,
       "juez_calibrado": 4,
-      "grupo": null,
+      "grupo": 4,
       "propuesta_ag16": 4,
       "motivo_propuesta": "Confirma el estado. La redacción telegráfica resta claridad conversacional."
     }
