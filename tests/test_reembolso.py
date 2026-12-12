@@ -63,6 +63,7 @@ def test_deriva_a_supervisor_segun_la_politica():
 
     res_no_deriva = calcular_reembolso(monto_pagado=300.0, horas_antes=80, motivo="cliente")
     assert res_no_deriva["monto"] == 300.0
+    assert res_no_deriva["porcentaje"] == 100
     assert res_no_deriva["requiere_supervisor"] is False
 
 

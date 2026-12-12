@@ -54,6 +54,6 @@ Escenario: cancelación con reembolso exactamente en el límite del agente
 # Escenario 6 (Nuevo - Paso 1): Rechazo estricto de entradas inválidas
 Escenario: rechazo de una cancelación con pago de cero soles
   Dado un pago registrado de S/ 0.00
-  Cuando el cliente solicita el cálculo por una cancelación a 10 horas del tour
+  Cuando se calcula el reembolso por cancelación con motivo "cliente" a 10 horas del tour
   Entonces el sistema rechaza la operación lanzando ValueError
 ```
