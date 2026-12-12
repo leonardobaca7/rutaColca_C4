@@ -8,6 +8,30 @@
 
 ---
 
+## Entrega AG-15 · Revisión de un PR asistido por IA
+
+| Evidencia | Ubicación |
+| --- | --- |
+| E1. HU-RC-21 y seis escenarios | [Especificación](specs/hu-rc-21/spec.md) |
+| E2. Revisión, dictamen y comparación con P1 | [Hoja de revisión](docs/ia/ag15/revision-pr.md) |
+| E3. Implementación, pruebas y compuertas | [Código](rutacolca/reembolso.py), [pytest](calidad/salida_pytest.txt), [versión oficial](calidad/salida_verificar.txt), [borrador](calidad/salida_verificar_v0.txt) |
+| E4. Reglas de IA | [AGENTS.md](AGENTS.md) |
+| E5. Prompts, correcciones y verificación | [Bitácora](docs/ia/ag15/bitacora-ia.md) |
+
+Reproducción desde la raíz con Python 3.10 o 3.11:
+
+```text
+python -m pip install -r calidad/requirements.txt
+python -m pytest -q tests_ia
+python calidad/verificar.py borrador_ia.reembolso_v0
+python calidad/verificar.py rutacolca.reembolso
+```
+
+Se esperan 3/3 pruebas propias del borrador, 2/7 compuertas para el borrador
+(salida 1) y 7/7 para la implementación oficial (salida 0).
+
+---
+
 ## 1. Integrantes del Equipo y Asignación de Roles
 
 Conforme a las directivas de las prácticas AG-08 y AG-09, los roles rotaron para asegurar que todos los miembros participen activamente en el diseño arquitectónico, la redacción de Structurizr DSL, el diseño orientado a objetos GoF y la auditoría con IA:
