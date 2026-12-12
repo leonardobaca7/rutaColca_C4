@@ -69,11 +69,10 @@ def calcular_reembolso(
         Decimal(str(monto_pagado)) * Decimal(porcentaje) / Decimal(100)
     ).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
 
-    monto_final = float(monto_decimal)
-    requiere_supervisor = bool(monto_final > LIMITE_AGENTE)
+    requiere_supervisor = monto_decimal > LIMITE_AGENTE
 
     return {
-        "monto": monto_final,
+        "monto": float(monto_decimal),
         "porcentaje": porcentaje,
         "requiere_supervisor": requiere_supervisor,
     }

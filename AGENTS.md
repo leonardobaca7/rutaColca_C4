@@ -38,6 +38,7 @@
 ### Regla 5: Desarrollo Guiado por Pruebas (TDD) Derivadas de Especificación
 - **Mandato:** Todo desarrollo debe iniciar formalmente por la lectura de los criterios de aceptación Gherkin en `specs/hu-rc-XX/spec.md`. Las pruebas unitarias deben escribirse y fallar antes de generar la implementación (*Red-Green-Refactor*).
 - **Prohibición:** Los agentes no deben redactar pruebas que validen su propio código preliminar sin contrastar los casos borde de la especificación (evitando el sesgo de confirmación donde la prueba valida el bug).
+- **Revisión:** Contrastar los valores esperados de cada aserción con la especificación y separar la suite docente del borrador de las pruebas de aceptación.
 - **Verificación:** Compuerta 1 (100 % pruebas aprobadas) y Compuerta 2 (Cobertura $\ge 90\%$).
 
 ### Regla 6: Complejidad Ciclomática y Estilo Limpio

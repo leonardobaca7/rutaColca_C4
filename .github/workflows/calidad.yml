@@ -20,16 +20,10 @@ jobs:
         with:
           python-version: "3.11"
           cache: "pip"
+          cache-dependency-path: calidad/requirements.txt
 
       - name: Instalar dependencias y herramientas de calidad
-        run: |
-          python -m pip install --upgrade pip
-          pip install pytest pytest-cov ruff bandit radon
-
-      - name: Ejecutar pruebas unitarias de la especificación (TDD)
-        run: |
-          python -m pytest -q tests
+        run: python -m pip install -r calidad/requirements.txt
 
       - name: Ejecutar compuertas de calidad integrales
-        run: |
-          python calidad/verificar.py rutacolca.reembolso
+        run: python calidad/verificar.py rutacolca.reembolso
